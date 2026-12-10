@@ -13,9 +13,9 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 节点 01 [HYSTERIA] (62.210.124.132)
+- name: 节点 01 [HYSTERIA] (62.210.70.191)
   type: hysteria
-  server: 62.210.124.132
+  server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -81,7 +81,7 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -92,7 +92,7 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 5
   proxies:
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -104,7 +104,7 @@ proxy-groups:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -115,7 +115,7 @@ proxy-groups:
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -126,7 +126,7 @@ proxy-groups:
   proxies:
   - 🎯 全球直连
   - 🚀 节点选择
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -137,7 +137,7 @@ proxy-groups:
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -149,7 +149,7 @@ proxy-groups:
   - DIRECT
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -160,7 +160,7 @@ proxy-groups:
   proxies:
   - REJECT
   - DIRECT
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -171,7 +171,7 @@ proxy-groups:
   proxies:
   - REJECT
   - DIRECT
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
@@ -183,7 +183,7 @@ proxy-groups:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 节点 01 [HYSTERIA] (62.210.124.132)
+  - 节点 01 [HYSTERIA] (62.210.70.191)
   - 节点 02 [HYSTERIA2] (2001:bc8:32d7:17b::10)
   - 节点 03 [HYSTERIA2] (2001:bc8:32d7:17b::11)
   - 节点 04 [HYSTERIA2] (2001:bc8:32d7:17b::12)
